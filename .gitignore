@@ -1,0 +1,19 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Logs, captures, and temporary lab outputs
+*.log
+*.pcap
+*.pcapng
+medusa-output-*.txt
+tmp/
+
+# Large external wordlists (keep only small lab sample lists tracked)
+wordlists/*.dic
+wordlists/rockyou*
+!wordlists/lab-users.txt
+!wordlists/lab-passwords.txt
